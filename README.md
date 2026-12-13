@@ -57,7 +57,7 @@ Soy estudiante de **Ingeniería de Sistemas** y desarrollador en formación, apa
   <img height="38" alt="Figma" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" />
 </div>
 
-**Otras herramientas:** Enterprise Architect, Draw.io y Oracle SQL Developer Data Modeler.
+**Otras herramientas:** Enterprise Architect y Oracle SQL Developer Data Modeler.
 
 ## 📌 Proyectos destacados
 
