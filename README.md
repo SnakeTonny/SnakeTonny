@@ -87,10 +87,11 @@ Bot desarrollado en Python para Telegram, orientado a la administración de list
 - 🤖 Inteligencia artificial.
 - 📱 Desarrollo de aplicaciones.
 
+¡Gracias por visitar mi perfil! Si compartimos intereses o quieres conversar sobre tecnología y desarrollo, no dudes en contactarme.
+
+**¡Que tengas un excelente día!** 🐍
+
 <div>
   <img src="https://raw.githubusercontent.com/MR-Addict/MR-Addict/build/snake/github-contribution-grid-snake.svg" alt="Snake animation" />
 </div>
 
-¡Gracias por visitar mi perfil! Si compartimos intereses o quieres conversar sobre tecnología y desarrollo, no dudes en contactarme.
-
-**¡Que tengas un excelente día!** 🐍
