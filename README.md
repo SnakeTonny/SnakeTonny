@@ -88,23 +88,7 @@ Bot desarrollado en Python para Telegram, orientado a la administración de list
 - 🤖 Inteligencia artificial.
 - 📱 Desarrollo de aplicaciones.
 
-## 📊 Estadísticas de GitHub
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SnakeTonny&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub de SnakeTonny" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SnakeTonny&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más utilizados por SnakeTonny" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SnakeTonny&theme=tokyo-night&hide_border=true" alt="Gráfico de actividad de SnakeTonny" />
-</div>
-
-<!-- La animación requiere configurar un workflow de GitHub Actions para generar el archivo SVG. -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/SnakeTonny/SnakeTonny/output/github-contribution-grid-snake.svg" alt="Animación de la serpiente de contribuciones de SnakeTonny" />
-</div>
-
----
 
 ¡Gracias por visitar mi perfil! Si compartimos intereses o quieres conversar sobre tecnología y desarrollo, no dudes en contactarme.
 
